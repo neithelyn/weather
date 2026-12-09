@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App — погода</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo"><div class="logo-icon"><svg width="28" height="28" viewBox="0 0 64 64"><circle cx="32" cy="32" r="12" fill="#0F4C75"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M13.6 13.6l5.7 5.7M44.7 44.7l5.7 5.7M13.6 50.4l5.7-5.7M44.7 19.3l5.7-5.7" stroke="#0F4C75" stroke-width="5" stroke-linecap="round"/></svg></div><span>Weather <span class="accent">App</span></span></div>
+  <p>Погода в любом городе мира</p>
+</header>
+
+<main>
+  <section class="card">
+    <form class="search" id="searchForm">
+      <input id="cityInput" type="text" placeholder="Город, например Бишкек" required>
+      <button type="submit">Найти</button>
+    </form>
+    <div class="search-extra">
+      <button class="geo-btn" id="geoBtn">📍 Моё местоположение</button>
+      <div class="recent" id="recent"></div>
+    </div>
+
+    <p class="status" id="status"></p>
+
+    <div class="now" id="now" hidden>
+      <div class="now-main">
+        <div>
+          <h2 id="cityName"></h2>
+          <p class="desc" id="desc"></p>
+        </div>
+        <div class="now-temp">
+          <span class="icon" id="icon"></span>
+          <span class="temp" id="temp"></span>
+        </div>
+      </div>
+      <div class="details">
+        <div><span>Ощущается</span><b id="feels"></b></div>
+        <div><span>Влажность</span><b id="humidity"></b></div>
+        <div><span>Ветер</span><b id="wind"></b></div>
+      </div>
+    </div>
+  </section>
+
+  <h2 class="section-title" id="forecastTitle" hidden>Прогноз на неделю</h2>
+  <div class="forecast" id="forecast"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
